@@ -1,0 +1,18 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="32" y1="18" x2="224" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect x="22" y="22" width="212" height="212" rx="52" fill="url(#g)" filter="url(#shadow)"/>
+  <path d="M76 84C76 75.1634 83.1634 68 92 68H164C172.837 68 180 75.1634 180 84V172C180 180.837 172.837 188 164 188H92C83.1634 188 76 180.837 76 172V84Z" fill="white" fill-opacity="0.18"/>
+  <path d="M91 164L111 136L126 154L143 128L166 164H91Z" fill="white" fill-opacity="0.92"/>
+  <circle cx="111" cy="99" r="13" fill="white" fill-opacity="0.92"/>
+  <text x="128" y="213" text-anchor="middle" font-family="Consolas, Cascadia Mono, monospace" font-size="40" font-weight="700" fill="white" fill-opacity="0.96">#%@</text>
+  <text x="128" y="49" text-anchor="middle" font-family="Consolas, Cascadia Mono, monospace" font-size="24" font-weight="700" fill="white" fill-opacity="0.9">ASCII</text>
+</svg>
